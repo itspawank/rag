@@ -1,4 +1,4 @@
 git+https://github.com/Azure-Samples/ai-rag-chat-evaluator/@2025-06-02
-azure-ai-evaluation[redteam]>=1.8.0
+azure-ai-evaluation[redteam]>=1.16.7
 rich
 dotenv-azd
