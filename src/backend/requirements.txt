@@ -312,7 +312,7 @@ starlette==0.47.2
     #   mcp
 tiktoken==0.9.0
     # via opentelemetry-instrumentation-openai
-tqdm==4.67.1
+tqdm==4.67.3
     # via openai
 types-requests==2.32.4.20250611
     # via openai-agents
